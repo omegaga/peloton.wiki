@@ -1,0 +1,5 @@
+1. Fix the stack smashing bug when running multi-threaded, long duration, high volume data scenario. (Siddharth)
+2. Generic value type. (Jianhong)
+3. Profiling. (Jianhong)
+4. Simple query mode. (Jianhong)
+5. TPC-C test (Siddharth)
